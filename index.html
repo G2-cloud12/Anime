@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090b1c" />
+    <meta name="description" content="Step into ANIMEVERSE, a collection of living, interactive anime-inspired worlds." />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>ANIMEVERSE — Beyond Reality</title>
+  </head>
+  <body>
+    <div id="app">
+      <div class="loading-screen" id="loading-screen" role="status" aria-live="polite">
+        <div class="loading-mark">A<span>V</span></div>
+        <p>Opening a doorway between worlds</p>
+        <div class="loading-track"><span id="loading-progress"></span></div>
+        <small id="loading-label">Preparing the atmosphere · 0%</small>
+      </div>
+      <main>
+        <section class="world-stage" id="home" aria-label="Interactive 3D world">
+          <canvas id="world-canvas" aria-label="Interactive 3D anime-inspired environment"></canvas>
+          <div class="stage-vignette" aria-hidden="true"></div>
+          <header class="site-header">
+            <a class="wordmark" href="#home" aria-label="Animeverse home"><span class="logo-glyph">A</span><span>ANIME<span class="wordmark-accent">VERSE</span></span></a>
+            <nav class="desktop-nav" aria-label="Main navigation">
+              <a href="#world-selector">Explore worlds</a>
+              <a href="#discover">Discover</a>
+              <a href="#gallery">Gallery</a>
+              <a href="#about">About</a>
+            </nav>
+            <div class="header-actions">
+              <button class="icon-button" id="sound-toggle" aria-label="Enable ambient sound" title="Ambient sound">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h4l5 4V6l-5 4H4Z"/><path d="M17 9a5 5 0 0 1 0 6M19.5 6.5a9 9 0 0 1 0 11"/></svg>
+              </button>
+              <label class="volume-control" aria-label="Ambient volume"><input id="volume-control" type="range" min="0" max="1" step="0.05" value="0.35" /></label>
+              <button class="icon-button" id="fullscreen-toggle" aria-label="Enter fullscreen" title="Fullscreen">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4M16 4h4v4M4 16v4h4M20 16v4h-4"/></svg>
+              </button>
+              <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+            </div>
+          </header>
+          <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+            <a href="#world-selector">Explore worlds</a><a href="#discover">Discover</a><a href="#gallery">Gallery</a><a href="#about">About</a>
+          </nav>
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-rule"></span> A living collection of worlds</p>
+            <h1>ANIME<span>VERSE</span></h1>
+            <p class="hero-tagline">Beyond Reality.<br /><em>Into Another World.</em></p>
+            <p class="hero-description">Discover beautiful worlds, explore magical environments and experience anime like never before.</p>
+            <button class="primary-button" id="enter-world"><span>Enter the world</span><span class="button-arrow">↗</span></button>
+            <p class="hero-hint"><span class="hint-dot"></span> Move to look around <span class="hint-separator">·</span> Click glowing lights to discover</p>
+          </div>
+          <div class="world-caption" aria-live="polite"><span class="caption-index">01</span><span class="caption-divider"></span><span><small>NOW EXPLORING</small><strong id="active-world-name">Sakura Town</strong></span></div>
+          <div class="stage-controls"><button class="stage-arrow" id="previous-world" aria-label="Previous world">←</button><span id="world-counter">01 / 04</span><button class="stage-arrow" id="next-world" aria-label="Next world">→</button></div>
+          <button class="scroll-cue" id="scroll-worlds" aria-label="Explore the worlds"><span></span>SCROLL TO EXPLORE</button>
+          <div class="world-selector" id="world-selector" aria-label="Choose a world"></div>
+        </section>
+
+        <section class="intro-section content-section" id="discover">
+          <div class="section-heading">
+            <p class="eyebrow"><span class="eyebrow-rule"></span> Find your elsewhere</p>
+            <h2>Every world has<br /><em>a story to tell.</em></h2>
+            <p>Four portals. Four different feelings. Choose a world and see where the next chapter takes you.</p>
+          </div>
+          <div class="world-grid" id="world-grid"></div>
+        </section>
+
+        <section class="gallery-section content-section" id="gallery">
+          <div class="gallery-heading">
+            <div><p class="eyebrow"><span class="eyebrow-rule"></span> Moments between worlds</p><h2>A little <em>wonder.</em></h2></div>
+            <div class="gallery-filters" role="group" aria-label="Filter gallery">
+              <button class="filter-button active" data-filter="all">All moments</button><button class="filter-button" data-filter="sakura">Sakura</button><button class="filter-button" data-filter="neon">Neon</button><button class="filter-button" data-filter="sky">Sky</button><button class="filter-button" data-filter="night">Night</button>
+            </div>
+          </div>
+          <div class="gallery-grid" id="gallery-grid"></div>
+        </section>
+
+        <section class="about-section content-section" id="about">
+          <div class="about-mark" aria-hidden="true">A<span>V</span></div>
+          <div><p class="eyebrow"><span class="eyebrow-rule"></span> A universe of your own</p><h2>Not just a place<br />to look at. <em>A place to feel.</em></h2>
+            <p>ANIMEVERSE is a small doorway into imagined places — made of light, geometry, atmosphere, and the moments you choose to find in them. Drift through at your own pace.</p>
+            <button class="text-button" id="return-home">Return to the beginning <span>↗</span></button>
+          </div>
+        </section>
+        <footer><a class="wordmark" href="#home"><span class="logo-glyph">A</span><span>ANIME<span class="wordmark-accent">VERSE</span></span></a><span>Made for the feeling of somewhere else.</span><a href="#home">Back to top ↑</a></footer>
+      </main>
+      <div class="world-info" id="world-info" role="dialog" aria-modal="true" aria-labelledby="info-title" aria-hidden="true">
+        <button class="info-close" id="info-close" aria-label="Close discovery">×</button><p class="eyebrow">A detail worth noticing</p><h2 id="info-title"></h2><p id="info-copy"></p>
+      </div>
+      <div class="gallery-viewer" id="gallery-viewer" role="dialog" aria-modal="true" aria-label="Gallery image" aria-hidden="true">
+        <button class="viewer-close" id="viewer-close" aria-label="Close gallery">×</button><button class="viewer-prev" id="viewer-prev" aria-label="Previous image">←</button><img id="viewer-image" alt="" /><div class="viewer-caption" id="viewer-caption"></div><button class="viewer-next" id="viewer-next" aria-label="Next image">→</button>
+      </div>
+      <div class="webgl-fallback" id="webgl-fallback" hidden><div class="fallback-art"></div><p class="eyebrow">Your browser's canvas is resting</p><h2>This universe still has stories for you.</h2><p>WebGL isn't available here, so the interactive 3D scene can't start. Explore the worlds and gallery below instead.</p><a class="primary-button" href="#discover">Discover the worlds <span class="button-arrow">↗</span></a></div>
+      <div class="sr-only" id="interaction-status" aria-live="polite"></div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

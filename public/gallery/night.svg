@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620">
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#10162f"/><stop offset=".7" stop-color="#353456"/><stop offset="1" stop-color="#8b6680"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="11"/></filter></defs>
+  <rect width="900" height="620" fill="url(#sky)"/><circle cx="690" cy="165" r="95" fill="#c7d1ef" opacity=".22" filter="url(#glow)"/><circle cx="690" cy="165" r="42" fill="#dbe4ff" opacity=".9"/>
+  <g fill="#f5e5ce"><circle cx="127" cy="105" r="2"/><circle cx="243" cy="185" r="2.5"/><circle cx="394" cy="83" r="2"/><circle cx="524" cy="158" r="2"/><circle cx="810" cy="72" r="2"/><circle cx="760" cy="285" r="2"/></g>
+  <path d="M0 444 150 373l120 75 154-112 147 99 180-101 149 108v178H0Z" fill="#202741"/>
+  <path d="M140 421h620v122H140z" fill="#303752"/><path d="M110 421h680v22H110z" fill="#73718c"/><path d="m110 421 76-52h528l76 52Z" fill="#414661"/>
+  <g fill="#ffd797" opacity=".82"><rect x="223" y="456" width="38" height="47"/><rect x="300" y="456" width="38" height="47"/><rect x="377" y="456" width="38" height="47"/><rect x="484" y="456" width="38" height="47"/><rect x="561" y="456" width="38" height="47"/><rect x="638" y="456" width="38" height="47"/></g>
+  <path d="M438 420v-83h24v83m-39-79h54" stroke="#c6a9c5" stroke-width="8"/>
+  <g fill="#84759d"><circle cx="90" cy="364" r="65"/><circle cx="30" cy="391" r="43"/><circle cx="835" cy="357" r="76"/><circle cx="780" cy="390" r="45"/></g>
+</svg>

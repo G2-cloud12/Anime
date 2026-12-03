@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620">
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#11192f"/><stop offset=".65" stop-color="#2b2851"/><stop offset="1" stop-color="#6c3e70"/></linearGradient><linearGradient id="street" x2="0" y2="1"><stop stop-color="#343454"/><stop offset="1" stop-color="#111a2b"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="9"/></filter></defs>
+  <rect width="900" height="620" fill="url(#sky)"/><circle cx="700" cy="120" r="70" fill="#72dfff" opacity=".18" filter="url(#glow)"/>
+  <path d="M0 145h175v375H0zM185 230h152v290H185zM574 95h175v425H574zM764 175h136v345H764z" fill="#171c36"/>
+  <path d="M0 500h900v120H0z" fill="url(#street)"/><path d="m230 500 215-40 214 40-105 120H337Z" fill="#435078" opacity=".6"/>
+  <g fill="none" stroke-width="8"><path stroke="#68e8ff" d="M45 210h84v75H45z"/><path stroke="#ff6abd" d="M614 180h93v112h-93z"/><path stroke="#f8d77f" d="M792 270h72v55h-72z"/></g>
+  <g fill="#88eeff" opacity=".8"><path d="M80 240h14v16H80zM111 240h14v16h-14zM650 207h15v15h-15zM680 207h15v15h-15z"/></g>
+  <g stroke="#98dfff" stroke-width="2" opacity=".48"><path d="m85 0-22 160M185 20l-28 190M390 0l-30 170M500 10l-24 200M824 0l-24 150M710 0l-25 150"/></g>
+  <path d="M450 460 371 620M450 460l79 160" stroke="#90d5ff" stroke-width="3" opacity=".45"/>
+</svg>

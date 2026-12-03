@@ -1,0 +1,38 @@
+export const worlds = [
+  {
+    id: 'sakura',
+    number: '01',
+    name: 'Sakura Town',
+    short: 'Petals in the last light',
+    description: 'A quiet village at the edge of spring, where lanterns begin to glow and the evening breeze carries blossoms through the streets.',
+    palette: { sky: 0x9a668e, fog: 0x5d506d, ground: 0x282b46, light: 0xffc2a1, accent: 0xffa8c2 },
+    hotspot: { title: 'The lantern keeper', copy: 'Every evening, the lanterns along this old street are lit one by one. The village says the warm light helps wandering spirits find their way home.' },
+  },
+  {
+    id: 'neon',
+    number: '02',
+    name: 'Neon Tokyo',
+    short: 'Rain over the city',
+    description: 'A midnight city of reflections, glowing signs, and soft rain. Somewhere above the crowded streets, a train is crossing the sky.',
+    palette: { sky: 0x182043, fog: 0x29264c, ground: 0x11182c, light: 0x88caff, accent: 0x64e4ff },
+    hotspot: { title: 'Midnight express', copy: 'A silver train slips between the rooftops every night at 00:17. Its windows are always lit, though nobody remembers seeing it stop.' },
+  },
+  {
+    id: 'sky',
+    number: '03',
+    name: 'Sky Kingdom',
+    short: 'A kingdom above the clouds',
+    description: 'Old stone gardens float in a sea of clouds. Water leaves their edges as silver ribbons, falling toward a world far below.',
+    palette: { sky: 0x92b5d0, fog: 0x91acc7, ground: 0x50687c, light: 0xffefc6, accent: 0xffe6a1 },
+    hotspot: { title: 'The wishing bell', copy: 'The bell in the high garden rings only when the wind changes direction. Local legend says it remembers every wish ever carried to the clouds.' },
+  },
+  {
+    id: 'night',
+    number: '04',
+    name: 'Academy After Dark',
+    short: 'The rooftop after class',
+    description: 'The last classroom lights are gone. Under a deep blue moon, the school rooftop belongs to the stars, the trees, and the quiet.',
+    palette: { sky: 0x171b3c, fog: 0x222646, ground: 0x1a203a, light: 0xc3ceff, accent: 0xb9c8ff },
+    hotspot: { title: 'The astronomy club', copy: 'A brass telescope has been left on the rooftop. Its sight is still warm, as if someone has just stepped away to watch the moon rise.' },
+  },
+];
